@@ -1,0 +1,108 @@
+.tablespace{
+   padding: 15px;
+  text-align: left;
+  border-collapse: collapse; 
+}
+
+.orderlistli{
+  margin-bottom: 10px;
+}
+.opacity{
+  opacity: 0.8;
+}
+.cards{
+  width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    background-color: #fbf3f5;
+}
+
+.cardcontent{
+  margin: 20px;
+}
+
+.flexcards{
+  opacity: 0.7;
+  display: flex;
+  justify-content: space-around;
+}
+
+.objimagesbox{
+width: 380px;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 0px 11px -5px, rgba(0, 0, 0, 0.2) -5px 0px 1px -5px, rgba(0, 0, 0, 0.2) 4px 0px 0px -5px;
+}
+.objimage{
+  width: 100%;
+      border-radius: 10px 10px 0px 0px;
+      
+}
+.flexobjcard{
+  display: flex;
+  justify-content: space-between;
+}
+
+.pinkbox{
+  background-color: #f7eef0;
+    padding: 60px;
+    margin: 70px 0px;
+    font-family: sans-serif;
+    display: flex;
+    gap: 50px;
+}
+
+.pinkimagebox{
+  width: 275px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px 0px 0px 0px;
+    position: relative;
+}
+
+.carimage{
+position: absolute;
+    bottom: 40px;
+    left: 40px;
+ 
+
+}
+.pinkboxheading{
+     margin: 0px 25px 100px 25px;
+     font-size: 22px;
+}
+.pinkboxpara{
+  margin: 0px;
+    background-color: #dfdfdf;
+    height: 50px;
+}
+.getcarprice{
+  color: orange;
+  text-decoration: none;
+}
+.pinkboxcontent{
+  opacity: 0.7;
+  line-height: 1.2;
+}
+
+@media screen and (max-width:767px) {
+  .tablespace{
+    padding: 0px;
+  }
+  .flexcards{
+    display: block;
+  }
+  .cards{
+    margin: auto;
+    margin-bottom: 20px;
+  }
+  .flexobjcard{
+    display: block;
+  }
+  .objimagesbox{
+    margin: 20px;
+  }
+  .pinkbox{
+    display: block;
+    margin: 70px 20px;
+  }
+}

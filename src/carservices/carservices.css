@@ -1,0 +1,28 @@
+.sectioncarservices{
+     padding: 15px 70px;
+    font-family: sans-serif;
+    font-size: 12px;
+    display: flex;
+    gap: 50px;
+    position: absolute;
+    width: 100%;
+    top: 80px;
+    z-index: 1;
+    background-color: white;
+}
+.sectioncarservices-box{
+     width: 300px;
+    height: 300px;
+    background-color: #f5eff0;
+    padding: 15px;
+    border-radius: 10px;
+}
+.bold{
+    font-size: 15px;
+}
+
+@media screen and (max-width:767px) {
+    .setwidinsmallsize{
+        top: 200px;
+    }
+}

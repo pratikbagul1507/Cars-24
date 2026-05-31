@@ -1,0 +1,28 @@
+.sectioncellcar{
+    padding: 15px;
+    font-family: sans-serif;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+    position: absolute;
+    width: 100%;
+    top: 80px;
+    background-color: white;
+    z-index: 1;
+
+}
+@media screen and (max-width:767px) {
+    .setwidinsmallsize{
+        top: 200px;
+    }
+}
+.boldtext{
+    font-size: 15px;
+}
+.sectioncellcar-box{
+width: 250px;
+}
+.obj{
+    margin-bottom: 20px;
+}

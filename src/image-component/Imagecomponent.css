@@ -1,0 +1,198 @@
+.container{
+  max-width: 1354px;
+    margin: auto;
+    padding: 0px;
+}
+.imagecomponent{
+    position: absolute;
+    display: flex;
+    margin: auto;
+    gap: 240px;
+   
+    bottom: 40px;
+    left: 100px;
+    
+}
+
+.section2-bagckround-image-box1{
+margin-top: 295px;
+    width: 306px;
+}
+
+.section2-sell-car{
+      margin-bottom: 0px;
+    font-size: 50px;
+    font-family: sans-serif;
+    color: white;
+
+}
+   
+
+
+.section2-get-payment{
+font-family: sans-serif;
+   
+    margin-top: 25px;
+    margin-bottom: 5px;
+    font-size: 25px;
+   
+}
+
+.sign-box{
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+    border-radius: 30px;
+    width: 460px;
+    
+} 
+.sign-box-car-number{
+font-family: sans-serif;
+    font-size: 20px;
+}
+.sign-box-inputbox{
+  margin: 20px 0px;
+}
+.inputbox{
+width: 100%;
+    height: 50px;
+    border-radius: 6px;
+    font-size: 30px;
+    text-align: center;
+    font-family: sans-serif;
+    color: gray;
+}
+.get-car-price{
+    background-color: #E65100;;
+    border-radius: 5px;
+    width: 100%;
+    height: 50px;
+    color: white;
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    margin: 20px 0px;
+}
+.sign-box-or{
+  font-size: 20px;
+  opacity: 0.6;
+}
+.car-brand{
+  opacity: 0.7;
+}
+.cars-logos{
+    margin: 20px 0px;
+}
+.cars-logos ul{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+    list-style-type: none;
+    padding: 0px;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.cars-logos ul li{
+ margin-right: 24px;
+    margin-bottom: 24px;
+    padding: 0;
+}
+.cars-logos ul li div{
+    width: 100%;
+    margin-top: 0;
+    background-color: #fafafa;
+    border: none;
+  
+}
+.cars-logos ul li div img{
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 32px;
+
+}
+.sign-box-view{
+  color: orange;
+  font-family: sans-serif;
+  margin: 20px 0px;
+}
+
+
+ @media screen and (max-width: 767px){
+ .section2-sell-car{
+    font-size: 20px;
+    color: white;
+}
+.section2-get-payment{
+    font-size: 20px;
+    color: white;
+} 
+ .cars-logos ul{
+    width: 176px;
+            overflow: auto;
+        height: 115px;
+ }
+ .cars-logos{
+    margin: 0px 0px 3px 0px;
+ }
+    .imagecomponent{            
+        width: 700px;
+        left: 10px;
+        gap :0px;
+        bottom: 10px;
+        align-items: center;
+    }       
+    .sign-box{
+        
+        padding: 0px 20px;
+        height: 23  0px;
+        width: 200px;
+    }
+    
+    .sign-box-car-number{
+        margin: 0px 0px 3px 0px;
+    }
+    .sign-box-or{
+        margin: 0px 0px 3px 0px;
+    }
+    .car-brand{
+
+        margin: 0px 0px 3px 0px;
+    }
+
+    .section2-bagckround-image-box1{
+        margin: 0px;
+        width: 230px;
+    }
+    .get-car-price{
+        
+       margin: auto;
+        width: 50%;
+        
+    }
+    .sign-box-inputbox{
+        margin: 0px 0px 10px 0px;
+        height: 30px;
+        
+
+    }
+    .inputbox{
+        height: 30px;
+        width: 55%;
+    }
+    .imagecomponent-flexbox{
+        display: flex;
+    }
+} 
+    
+@media screen and (max-width: 767px) {
+    .imagecomponent{
+        width: 475px;
+    }
+
+}

@@ -1,0 +1,117 @@
+
+.section3{
+transition: all 8s ease-in-out;
+border: 1px solid black;
+border-radius: 10px;
+width: 800px;
+margin: 20px;
+padding: 20px;
+font-family: sans-serif;
+position: absolute;
+z-index: 1;
+background-color: white;
+box-shadow: 0px 0px 17px 7px gray;
+
+}
+.section3-title{
+  width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+  
+}
+.section3-title img{
+    height: 30px;
+    vertical-align: middle;
+    opacity: 0.4;
+}
+.section3-imputbox{
+  width: 100%;
+    border: none;
+ width: 100%;
+    border: none;
+    border-radius: 10px;
+    height: 35px;
+    font-size: 20px;
+    outline: none;
+    
+   
+}
+
+.section3-a-box{
+ display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.secction3-searchbox{
+align-items: center;
+    display: flex;
+    width: 530px;
+    height: 40px;
+    border: 1px solid #897777;
+    border-radius: 10px;
+}
+
+.secction3-search-icon{
+height: 20px;
+margin: 10px;
+}
+.section3-nextinputbox{
+  display: flex;
+  align-items: center;
+}
+.secction3-map-pin{
+height: 20px;
+
+}
+.section3-h3{
+
+  margin: 0px;
+}
+.section3-p{
+   
+  margin: 0px;
+}
+.section3-images ul{
+  display: flex;
+    flex-wrap: wrap;
+    margin: 0px;
+    list-style-type: none;
+    padding: 0px;
+    width: 100%;
+    justify-content: space-around;
+
+}
+.section3-images ul li{
+  margin-right: 24px;
+    margin-bottom: 24px;
+    padding: 0;
+    text-align: center
+    
+}
+.section3-images ul li b{
+  font-size: 15px;
+}
+
+.section3-images ul li div{
+  width: 100%;
+    margin-top: 0;
+    background-color: #fafafa;
+    border: none;
+}
+
+.section3-images ul li div img{
+  top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 80px;
+}
+
+.main{
+      position: relative;
+    display: flex;
+    justify-content: center;
+      transition: all 8s ease-in-out;
+}

@@ -1,0 +1,105 @@
+body{
+  padding: 0px;
+  margin: 0px;
+}
+.container{
+  max-width: 1354px;
+    margin: auto;
+    padding: 0px;
+   
+}
+.section1{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 102px;
+    position: sticky;
+    margin: 10px;
+    
+} 
+
+@media screen and (max-width: 767px){
+.section1{
+  padding: 0px;
+}
+.section1-navigation{
+   display: block !important; 
+     
+}
+}
+  
+
+
+.cars24-logo{
+height: 35px;
+}
+.section1-navigation-box{
+  align-self: center;
+}
+.section1-navigation{
+  align-self: center;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+
+}
+.section1-ul{
+
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.section1-ul li a{
+     display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+
+.section1-ul li{
+    float: left;
+}
+.section-profile{
+  display: flex;
+  align-self: center;
+  cursor: pointer;
+}
+.profile-icon{
+  height: 20px;
+      margin-top: 10px;
+          margin-right: 10px;
+}
+.Sign-in{
+margin: 0px;
+font-size: 11px;
+  font-family: sans-serif;
+}
+.Account{
+margin: 0px;
+font-family: sans-serif;
+}
+
+.locationbox{
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    background-color: #f7f7f7;
+}
+ .locationbox img {
+  height: 20px;
+}
+
+.locationbox a {
+  text-decoration: none;
+  color: black;
+}
+.sellcar{
+  color: rgb(255, 123, 0)!important;
+}
+

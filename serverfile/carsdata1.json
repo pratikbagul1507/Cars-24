@@ -1,0 +1,26 @@
+{
+  "carsdata1": [
+    { "name": "brows by modul" },
+        { "name": "brows by make" },
+        { "name": "brows by piece " },
+        { "name": "brows by body type" },
+        { "name": "brows by fuel type" },
+        { "name": "brows by transmition" },
+        { "name": "brows by city"}
+  ],
+   "carsdata2" : [
+                { "name": "Used Hyudai 10 Cars In New Delhi" },
+                { "name": "Used Maruti R Car In New delhi" },
+                { "name": "Used Maruti beleni 10 Cars In New Delhi" },
+                { "name": "Used Hyudai city 10 Cars In New Delhi" },
+                { "name": "Used Hyudai creta 10 Cars In New Delhi" }
+            ],
+           "carsdata3" : [
+                { "name": "Used Hyudai 10 Cars In New Delhi" },
+                { "name": "Used Maruti R Car In New delhi" },
+                { "name": "Used Maruti beleni 10 Cars In New Delhi" },
+                { "name": "Used Hyudai city 10 Cars In New Delhi" },
+                { "name": "Used Hyudai creta 10 Cars In New Delhi" }
+            ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,49 @@
+.sectionusedcar{
+    
+    font-family: sans-serif;
+    font-size: 12px;
+    width: 100%;
+    background-color: white;
+    gap: 50px;
+    position: absolute;
+    top: 80px;
+  z-index: 1;
+}
+
+@media screen and (max-width:767px) {
+    .setwidinsmallsize{
+        top: 200px;
+    }
+}
+
+.buyusedcar{
+    display: flex;
+        justify-content: space-around;
+        
+    margin: 30px;
+    
+
+} 
+.arrow{
+    color: #E07A5F; 
+    font-size: 18px;
+    font-weight: bold;
+}
+.changecity-obj{
+    
+}
+ .changecity{
+        background-color: #fbe6ea;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+.obj{
+    margin-bottom: 20px;
+}
+.space{
+   margin: 10px 20px;
+    display: flex;
+       justify-content: space-between;
+    align-items: center;
+} 

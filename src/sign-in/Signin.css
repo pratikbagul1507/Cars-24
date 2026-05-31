@@ -1,0 +1,132 @@
+
+
+.sectionsignin{
+display: flex;
+    width: 1024px;
+    margin: auto;
+    height: 550px;
+    overflow: hidden;
+   
+}
+.section4-img-box,.section4-login{
+width: 50%;
+}
+.section4-img-box{
+    position: relative;
+}
+
+.section4-carsimage{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 0px 0px 10px;
+   
+}
+
+.section4-img-box p{
+    padding: 0px;
+    margin: 0px;
+    font-size: 45px;
+    font-family: sans-serif;
+    max-width: 400px;
+    position: absolute;
+    top: 50px;
+    left: 200px;
+    color: white;
+}
+
+
+.cars24logo{
+    position: absolute;
+    top: 30px;
+    left: 50px;
+}
+.section4-login{
+padding: 40px;
+font-family: sans-serif;
+opacity: 0.6;
+}
+.section4-crossimages{
+    text-align: left;
+    display: flex;
+    justify-content: end;
+}
+.section4-crossimages img{
+    width: 30px;
+    background-color: #dbdbdb;
+    border-radius: 15px;
+}
+.logoin{
+font-size: 20px;
+}
+.to-continue{
+font-size: 20px;
+margin: 0px;
+}
+.section4-mobilenumber{
+    opacity: 0.5;
+    margin-top: 40px;
+}
+.secction4-searchbox{
+   display: flex;
+    border: 1px solid black;
+    width: 330px;
+    border-radius: 10px;
+    font-size: 20px;
+    overflow: hidden;
+    padding: 0px 10px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+
+}
+   .secction4-searchbox p{
+    margin: 0px;
+   }
+
+.section4-imputbox{
+    border: none;
+    font-size: 20px;
+    width: 100%;
+    outline: none;
+    margin: 0px 10px;
+}
+
+.section4-whatsapp{
+   display: flex;
+    margin: 40px 0px;
+    width: 380px;
+    gap: 12px;
+}
+
+.section4-whatsapp div p{
+    margin: 0px;
+}
+.section4-checbox{
+    width: 20px;
+    border: 10px;
+    margin-left: 30px;
+}
+.section4-otpbox{
+    background-color: #f3e9e9;
+    border: none;
+    text-align: center;
+    font-size: 20px;
+    padding: 15px;
+    width: 325px;
+    border-radius: 10px;
+}
+
+
+.section4-otpbox::placeholder {
+  color: white;    
+  font-size: 20px;   
+  font-weight: bold; 
+  opacity: 1; 
+}
+.section4-unorder{
+margin: 40px 0px;
+}
+
+.section4-unorder a{
+color: black;
+}
