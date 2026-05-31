@@ -13,10 +13,10 @@ import { Link } from 'react-router-dom';
 
 function Navigation({locationtrue,city,istrue,}){
  const [usedcar,setUsedcar]=useState(false);
-// const [sellcar,setSellcar]=useState(false)
-// const [carfinance,setCarfinance]=useState(false)
-// const [newcar,setNewcar]=useState(false)
-// const [carservice,setCarservice]=useState(false)
+const [sellcar,setSellcar]=useState(false)
+const [carfinance,setCarfinance]=useState(false)
+const [newcar,setNewcar]=useState(false)
+const [carservice,setCarservice]=useState(false)
 
 return(
     <>
@@ -35,10 +35,10 @@ return(
                     <div className="section1-navigation-box">
                     <ul className="section1-ul">
                         <li onMouseMove={()=> setUsedcar(true)}onMouseLeave={()=>setUsedcar(false)}><a href="Buy used car">Buy used car</a></li>
-                        {/* <li onMouseMove={()=> !istrue && setSellcar(true)}onMouseLeave={()=>setSellcar(false)} ><a className='sellcar' href="Sell car"><b>Sell car</b></a></li>
+                        <li onMouseMove={()=> !istrue && setSellcar(true)}onMouseLeave={()=>setSellcar(false)} ><a className='sellcar' href="Sell car"><b>Sell car</b></a></li>
                         <li onMouseMove={()=> !istrue && setCarfinance(true)}onMouseLeave={()=>setCarfinance(false)} ><a href="Car finance">Car finance</a></li>
                         <li onMouseMove={()=> !istrue && setNewcar(true)}onMouseLeave={()=>setNewcar(false)}><a href="New car">New car</a></li>
-                        <li onMouseMove={()=> !istrue && setCarservice(true)}onMouseLeave={()=>setCarservice(false)}><a href="Car services">Car services</a></li> */}
+                        <li onMouseMove={()=> !istrue && setCarservice(true)}onMouseLeave={()=>setCarservice(false)}><a href="Car services">Car services</a></li>
                     </ul>
                     </div>
                 </div>
@@ -61,10 +61,10 @@ return(
             
         </div>
          {usedcar && <Buyusedcar />}
-        {/* {sellcar && <Sellcar />}
+        {sellcar && <Sellcar />}
         {carfinance && <Carfinance />}
         {newcar && <Newcar />}
-        { carservice && <Carservices />} */}
+        { carservice && <Carservices />}
 
 
             
